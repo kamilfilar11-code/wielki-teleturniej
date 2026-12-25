@@ -1,0 +1,13 @@
+
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wielki Teleturniej 9</title><link rel="stylesheet" href="/style.css"></head><body>
+<div id="app"><header><div class="logo">★ WIELKI TELETURNIEJ ★</div><div id="status">9 GRACZY • JEDEN ZWYCIĘZCA</div></header>
+<main id="screen">
+<section class="hero"><h1>Wielki Teleturniej</h1><p>Rysowanie • Quiz • Licytacja • Wieża skoków • Mini-gry</p><div class="actions"><button id="host">Utwórz pokój – ekran TV</button><button class="secondary" id="joinToggle">Dołącz z telefonu</button></div></section>
+<section id="join" class="panel hidden"><h2>Dołącz do gry</h2><input id="roomCode" placeholder="KOD POKOJU" maxlength="4"><input id="playerName" placeholder="Twoja ksywka" maxlength="18"><button id="joinBtn">Dołącz</button><p id="joinError" class="error"></p></section>
+<section id="room" class="hidden"><div class="roomhead"><div>KOD POKOJU <strong id="code"></strong></div><div id="count"></div></div><div id="hostPanel" class="hidden"><h2>Wybierz konkurencję</h2><div class="modes">
+<button data-mode="quiz">🧠 Quiz</button><button data-mode="draw">🎨 Rysowanie</button><button data-mode="auction">🔨 Licytacja</button><button data-mode="tower">🗼 Wieża skoków</button><button data-mode="reflex">⚡ Refleks</button><button data-mode="riddle">❓ Zagadki</button>
+</div><button id="next" class="secondary">Zakończ rundę / menu</button></div>
+<div id="playerPanel" class="hidden"><h2 id="playerGreeting"></h2><button id="ready">Jestem gotowy!</button><div id="controller"></div></div>
+<div id="gameArea" class="panel"><h2 id="gameTitle">Czekamy na ekipę…</h2><p id="prompt">Wejdź na stronie z telefonu, wpisz kod pokoju i wybierz ksywkę.</p><div id="gameContent"></div></div>
+<h2>Tablica wyników</h2><div id="scores" class="scores"></div></section></main><footer>Gra imprezowa dla maksymalnie 9 osób • Punkty są tylko wirtualne</footer></div>
+<script src="/socket.io/socket.io.js"></script><script src="/game.js"></script></body></html>
